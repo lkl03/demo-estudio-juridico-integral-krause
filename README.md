@@ -1,2 +1,7 @@
-# demo-estudio-juridico-integral-krause
-Demo web para Estudio Juridico integral Krause — diseñada por eterlab.
+# Estudio Juridico integral Krause
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
